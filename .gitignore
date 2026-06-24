@@ -1,0 +1,31 @@
+# =============================================
+# KNIME Installation (trop volumineux ~805 MB)
+# =============================================
+knime_5.8.3/
+*.tar.gz
+*.tar.bz2
+
+# Dossiers source (remplacés par la structure organisée)
+WA_Fn-UseC_-Telco-Customer-Churn/
+capture datamining/
+
+# Fichier résultat à la racine (copié dans results/)
+resultats_churn.xlsx
+
+# OS & Editeurs
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*~
+
+# Python (si utilisé ultérieurement)
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.ipynb_checkpoints/
+
+# Logs
+*.log
